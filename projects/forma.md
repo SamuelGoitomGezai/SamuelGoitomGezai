@@ -6,6 +6,8 @@ A local application for extracting and checking information from short business 
 
 [Source code and local setup](https://github.com/SamuelGoitomGezai/ai-structured-data-engine)
 
+![The running Forma app in demo mode, showing a checked result alongside its source text.](https://raw.githubusercontent.com/SamuelGoitomGezai/ai-structured-data-engine/main/docs/images/forma-demo.png)
+
 ## The problem
 
 A model can return valid JSON with the wrong information in it. I’m using Forma to learn how to put checks between a model response and the application that uses it.
